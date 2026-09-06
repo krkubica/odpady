@@ -1,0 +1,3 @@
+importScripts('https://www.gstatic.com/firebasejs/12.3.0/firebase-app-compat.js','https://www.gstatic.com/firebasejs/12.3.0/firebase-messaging-compat.js');
+firebase.initializeApp({apiKey:'AIzaSyCm-3yhMTRMc-_yqgzTbO0cHR5DdM-EGbo',authDomain:'odpady-zagajnikowa.firebaseapp.com',projectId:'odpady-zagajnikowa',messagingSenderId:'283331752282',appId:'1:283331752282:web:fd546a226464c0fd6a0363'});
+firebase.messaging();self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
